@@ -36,7 +36,8 @@ def build():
     html = html.replace("</head>", "<!--\n" + notices.replace("-->", "-- >") + "\n-->\n</head>")
     assert "../assets/" not in html and "<script src=" not in html
     destination = ROOT / "index.html"
-    destination.write_text(html, encoding="utf-8")
+    # Conserva el mismo HTML portátil en Windows, macOS y Linux.
+    destination.write_bytes(html.replace("\n", "\r\n").encode("utf-8"))
     print(destination, f"({destination.stat().st_size:,} bytes)")
 
 

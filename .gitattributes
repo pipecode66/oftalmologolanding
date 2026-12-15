@@ -1,5 +1,6 @@
 * text=auto
 index.html -text
+*.svg text eol=lf
 *.png binary
 *.webp binary
 *.woff2 binary
