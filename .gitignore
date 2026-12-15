@@ -1,0 +1,12 @@
+# Material de referencia local y notas de la presentación
+/src/original.html
+/LEEME.md
+/assets/fotos/*.txt
+
+# Las fotos generadas se distribuyen en WebP. La foto original se usa en PNG.
+/assets/fotos/*.png
+!/assets/fotos/04.png
+
+__pycache__/
+Thumbs.db
+.DS_Store
